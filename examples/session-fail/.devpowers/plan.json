@@ -1,0 +1,19 @@
+{
+  "tool": "devpowers",
+  "version": 1,
+  "name": "failed-claim-demo",
+  "tier": "S",
+  "new_project": false,
+  "created": "2026-12-05T07:09:12+00:00",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "shout function",
+      "files": [
+        "notes.py",
+        "test_notes.py"
+      ],
+      "risk": "normal"
+    }
+  ]
+}

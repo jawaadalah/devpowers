@@ -1,0 +1,25 @@
+{
+  "verdict_id": "V-6f6b8a-9eb5b8eb",
+  "session": "20261205T070913Z-6f6b8a",
+  "verdict": "FAIL",
+  "tier_declared": "S",
+  "tier_floor": "S",
+  "stats": {
+    "changed_files": 0,
+    "lines_changed": 0
+  },
+  "chain_ok": true,
+  "last_chain_hash": "9eb5b8eb8e0442990c314ed766865ebef645cc8ab6125f03451787122221063d",
+  "violations": [],
+  "missing": [
+    "task T1: no fresh successful runner evidence (no run recorded)"
+  ],
+  "notes": [],
+  "tasks": {
+    "T1": {
+      "proven": false,
+      "last_run_seq": null
+    }
+  },
+  "checked_at": "2026-12-05T07:10:41+00:00"
+}

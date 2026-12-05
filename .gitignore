@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.devpowers/sessions/
+!examples/session-pass/.devpowers/sessions/
+!examples/session-pass/.devpowers/sessions/**
+!examples/session-fail/.devpowers/sessions/
+!examples/session-fail/.devpowers/sessions/**

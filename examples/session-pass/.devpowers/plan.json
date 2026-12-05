@@ -1,0 +1,30 @@
+{
+  "tool": "devpowers",
+  "version": 1,
+  "name": "textstat-demo",
+  "tier": "M",
+  "new_project": false,
+  "created": "2026-12-05T07:08:58+00:00",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Counting functions with tests",
+      "files": [
+        "textstat.py",
+        "test_textstat.py"
+      ],
+      "risk": "normal",
+      "verify": "python3 test_textstat.py"
+    },
+    {
+      "id": "T2",
+      "title": "CLI entry point and usage doc",
+      "files": [
+        "textstat.py",
+        "USAGE.md"
+      ],
+      "risk": "normal",
+      "verify": "python3 textstat.py sample.txt"
+    }
+  ]
+}

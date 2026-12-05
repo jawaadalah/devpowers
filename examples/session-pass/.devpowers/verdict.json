@@ -1,0 +1,27 @@
+{
+  "verdict_id": "V-417a8b-60220720",
+  "session": "20261205T070900Z-417a8b",
+  "verdict": "PASS",
+  "tier_declared": "M",
+  "tier_floor": "S",
+  "stats": {
+    "changed_files": 0,
+    "lines_changed": 0
+  },
+  "chain_ok": true,
+  "last_chain_hash": "602207200ab9b624736acfe76cb7b5c1d87e8e0b364570c003dd8cfc86365901",
+  "violations": [],
+  "missing": [],
+  "notes": [],
+  "tasks": {
+    "T1": {
+      "proven": true,
+      "last_run_seq": 2
+    },
+    "T2": {
+      "proven": true,
+      "last_run_seq": 3
+    }
+  },
+  "checked_at": "2026-12-05T07:10:40+00:00"
+}
